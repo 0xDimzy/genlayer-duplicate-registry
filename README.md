@@ -13,6 +13,23 @@ it is the same core idea in different words.
 Accepted entries and every verdict, with its reason, stay on-chain. Anyone
 can audit why something was let in or kept out.
 
+## Live on Studionet
+
+- Contract: `0x6da189E6da283Ecb103bfE07aA3859EB20bEf7A5`
+- Explorer: https://explorer-studio.genlayer.com/address/0x6da189E6da283Ecb103bfE07aA3859EB20bEf7A5
+- Deploy tx: `0x74cd5e0c00ca2668a12ad3a115ef08979e06535034c4635dec9ee4327ca58eee` (FINALIZED)
+
+Live test, 15 Dec 2026: "Offline mesh payments" was accepted as entry 1
+and "River sensor bounty" as entry 2. "Pay without signal" was then
+judged `duplicate: true`, `duplicate_of: 1`, with the validators'
+reasoning stored on-chain. `get_registry()` showed `entry_count: 2` and
+`submission_count: 3`.
+
+Register txs:
+`0xc657971c111e20c2804bc1521416d242b6ad6fe1713f32709d5f61ea995efb0e`,
+`0xdc242c615ec9a203058142178662422a0466f7f8d892e1dfad23dccdebb81a13`,
+`0x14a09b891d9b2e025feec67fd90e01be48c91a8b1f88ae9abd260e9ea7556067`.
+
 ## How it works
 
 - `register(title, summary)` — anyone can submit. Title 3–120 chars,
